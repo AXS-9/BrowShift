@@ -1,0 +1,31 @@
+{
+  "name": "browshift",
+  "version": "1.0.0",
+  "description": "Local, zero-extension browser tab & window transfer tool for Chrome, Safari, and Firefox.",
+  "type": "module",
+  "bin": {
+    "browshift": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "ui": "node src/server.js",
+    "cli": "node src/cli.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "browser",
+    "tabs",
+    "transfer",
+    "chrome",
+    "safari",
+    "firefox",
+    "applescript",
+    "jxa",
+    "cli"
+  ],
+  "license": "MIT"
+}
